@@ -1,6 +1,14 @@
+<div align="center">
+
+<img src="icons/icon128.png" width="96" height="96" alt="">
+
 # Senpai for MyAnimeList
 
-A Chrome extension that makes [MyAnimeList](https://myanimelist.net) nicer to browse: readable recommendation, news and character pages, hover previews, a bigger page, no ads on title pages, and a small panel with your pins, history and stats.
+**MyAnimeList, but nicer.** A Chrome extension for readable recommendation, news and character pages, hover previews, light or dark, a bigger page, no ads on title pages, and a small panel with your pins, history and stats.
+
+<a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2e51a2?style=flat-square" alt="MIT license"></a>&nbsp;<a href="https://buymeacoffee.com/thock"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-thock-FFC93C?style=flat-square&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee"></a>
+
+</div>
 
 ![Recommendations as cards: big covers, 1, 2 or 3 per line](media/cards.gif)
 
@@ -46,8 +54,6 @@ Not on the Chrome Web Store yet. To try it:
 2. Open `chrome://extensions`, turn on **Developer mode**.
 3. Click **Load unpacked** and pick the unzipped folder.
 
-The built-in mascots (Rem, L, Bless) are fan GIFs of characters that belong to their creators.
-
 ## Privacy
 
 Everything stays in your browser. The extension only talks to myanimelist.net, using your existing login to read your own profile for the panel. Pasting an image link asks permission for that one site, at that moment. No tracking, no accounts.
@@ -59,6 +65,12 @@ Use **Feedback** in the panel, [the form](https://tally.so/r/o9MWKN) (no account
 ## Support
 
 If it's useful to you: [buy me a coffee](https://buymeacoffee.com/thock).
+
+## Credits
+
+- Icons in the panel: [GitHub Octicons](https://primer.style/octicons) (MIT).
+- Music in the demo video: "2 PM" by Philip Milman, from Lud and Schlatt's Musical Emporium, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Sound effects from [Pixabay](https://pixabay.com/sound-effects/).
+- Built-in mascots: fan GIFs of Rem (Re:Zero), L (Death Note) and Bless; the characters belong to their creators.
 
 ## License
 
