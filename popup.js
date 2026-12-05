@@ -16,6 +16,12 @@ document.addEventListener('click', e => {
 // The feedback form gets the version, so a bug report says which build it came from (a hidden field in Tally).
 $('feedbackLink').href += `?version=${encodeURIComponent(chrome.runtime.getManifest().version)}`;
 
+// background.js watches this connection: when the panel closes it drops, and the MAL tab you're on reloads once
+// if a setting that only applies on page load changed. The ping keeps the background script awake meanwhile,
+// since Chrome stops an idle one after 30 seconds and it would miss the close.
+const panelPort = chrome.runtime.connect({ name: 'panel' });
+setInterval(() => panelPort.postMessage('ping'), 20000);
+
 // ---- Tabs ----
 document.querySelectorAll('.tabs a').forEach(a => (a.onclick = e => {
   e.preventDefault();

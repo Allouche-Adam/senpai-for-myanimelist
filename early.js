@@ -56,10 +56,6 @@
   const sync = s => { localStorage.mbrSettings = JSON.stringify(s); apply(s); };
   chrome.storage.sync.get(MBR_DEFAULTS, sync);
   // Changes made in the popup apply to open tabs right away.
-  chrome.storage.onChanged.addListener((c, area) => {
-    if (area !== 'sync') return;
-    // The master switch touches every feature, most of which only build once per page, so reload to show it at once.
-    if (c.enabled) return location.reload();
-    chrome.storage.sync.get(MBR_DEFAULTS, sync);
-  });
+  // (Settings that need a page reload are handled by background.js when the panel closes.)
+  chrome.storage.onChanged.addListener((_, area) => area === 'sync' && chrome.storage.sync.get(MBR_DEFAULTS, sync));
 })();
