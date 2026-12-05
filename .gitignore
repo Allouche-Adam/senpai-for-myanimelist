@@ -1,0 +1,8 @@
+# Design-checker cache, not part of the extension
+.impeccable/
+
+# Copyrighted mascot GIFs (Rem, L, Bless) stay local only; see README
+mascots/
+
+# Packaged builds for the store
+*.zip

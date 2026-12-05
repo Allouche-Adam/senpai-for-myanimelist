@@ -1,0 +1,100 @@
+/* Mirrors MAL's classic look (Verdana, one size up from MAL's 11px since that was hard to read), blue nav bar, pale-blue title bar,
+   bold section headers with a grey rule, square everything. */
+* { box-sizing: border-box; }
+body { width: 520px; margin: 0; font: 12px Verdana, Arial, sans-serif; color: #323232; background: #fff; }
+a { color: #1c439b; text-decoration: none; }
+a:hover { text-decoration: underline; }
+[hidden] { display: none !important; }
+
+.nav { display: flex; justify-content: space-between; align-items: center; background: #2e51a2; color: #fff; font: bold 14px Avenir, "Lucida Grande", Verdana, sans-serif; padding: 8px 10px; }
+.nav .links { display: flex; align-items: center; gap: 12px; font: normal 11px Verdana, Arial, sans-serif; }
+.nav .links a { display: inline-flex; align-items: center; gap: 4px; color: #fff; text-decoration: none; opacity: .85; }
+.nav .links a:hover, .nav .links a:focus-visible { opacity: 1; text-decoration: underline; }
+.nav svg { width: 14px; height: 14px; fill: currentColor; }
+.nav a[aria-label] svg { width: 16px; height: 16px; }
+.titlebar { display: flex; justify-content: space-between; align-items: center; background: #e1e7f5; border-bottom: 1px solid #bebebe; padding: 5px 10px; }
+#user { font: bold 14px Verdana, Arial, sans-serif; color: #000; }
+.tabs a { margin-left: 4px; padding: 2px 5px; }
+.tabs a.on { background: #2e51a2; color: #fff; text-decoration: none; }
+
+main { padding: 4px 10px 10px; }
+section { margin-top: 10px; }
+h2 { font-size: 13px; font-weight: bold; color: #000; margin: 0 0 6px; padding-bottom: 3px; border-bottom: 1px solid #bebebe; }
+h2 .more { float: right; font-weight: normal; font-size: 12px; }
+h3 { font-size: 12px; font-weight: bold; margin: 6px 0 4px; text-transform: capitalize; }
+.grey { color: #787878; }
+.small { font-size: 11px; }
+.empty { color: #787878; margin: 4px 0; }
+/* Empty messages span the whole cover row instead of squeezing into the first cell. */
+.covers .empty { grid-column: 1 / -1; }
+.error { color: #a12f31; margin: 4px 0; }
+
+/* Five covers per row, picture first, title under it, like MAL's seasonal strips. */
+.covers { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+.cover { display: block; font-size: 12px; line-height: 1.3; }
+.cover img { width: 100%; aspect-ratio: 225 / 320; object-fit: cover; display: block; border: 1px solid #bebebe; margin-bottom: 3px; }
+.cover span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+
+.update { display: flex; gap: 8px; padding: 4px 0; border-bottom: 1px solid #ebebeb; }
+.update img { width: 40px; height: 56px; object-fit: cover; display: block; border: 1px solid #bebebe; }
+.utitle { font-weight: bold; display: block; margin-bottom: 2px; }
+
+.statcols { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.statline { margin-bottom: 2px; }
+.statcols ul { list-style: none; margin: 6px 0 0; padding: 0; }
+.statcols li { display: flex; align-items: center; gap: 5px; margin-bottom: 3px; }
+.statcols li b { margin-left: auto; font-weight: normal; }
+/* MAL's list-status colors. */
+.dot { width: 8px; height: 8px; border-radius: 50%; background: #c3c3c3; }
+.dot.watching, .dot.reading { background: #2db039; }
+.dot.completed { background: #26448f; }
+.dot.on_hold { background: #f9d457; }
+.dot.dropped { background: #a12f31; }
+
+.row { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 5px 0; border-bottom: 1px solid #ebebeb; }
+.row small { color: #787878; }
+select { font: inherit; padding: 1px 2px; border: 1px solid #a9a9a9; background: #fff; }
+.note { color: #787878; margin: 10px 0 0; }
+
+/* Thin, square scrollbar in MAL's greys, blue while dragging. Only ::-webkit-scrollbar is used:
+   adding the standard scrollbar-width/scrollbar-color would make Chrome ignore these rules. */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: #f6f6f6; border-left: 1px solid #ebebeb; }
+::-webkit-scrollbar-thumb { background: #bebebe; }
+::-webkit-scrollbar-thumb:hover { background: #8a8a8a; }
+::-webkit-scrollbar-thumb:active { background: #2e51a2; }
+
+/* Mascot settings */
+#user { display: flex; align-items: center; gap: 6px; }
+#panelMascot img { height: 28px; width: auto; margin: -6px 0; vertical-align: middle; }
+.mascot-row { display: flex; align-items: center; gap: 10px; }
+/* The slot keeps its size when empty (None), so rows stay lined up either way. */
+.pic { height: 48px; width: 48px; flex: none; }
+.pic img { width: 100%; height: 100%; object-fit: contain; }
+.grow { flex: 1; }
+.stickers { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; }
+.stickers:empty { display: none; }
+.sticker { position: relative; width: 48px; height: 48px; border: 1px solid #bebebe; }
+.sticker img { width: 100%; height: 100%; object-fit: contain; }
+.sticker .remove { position: absolute; top: -1px; right: -1px; width: 16px; height: 16px; padding: 0; border: 0; background: #a12f31; color: #fff; font: bold 12px/16px Verdana, sans-serif; cursor: pointer; }
+.btn { padding: 2px 10px; border: 1px solid #2e51a2; background: #2e51a2; color: #fff; font: inherit; cursor: pointer; }
+.btn:hover { background: #4065ba; }
+#stickerUrl { flex: 1; font: inherit; padding: 2px 4px; border: 1px solid #a9a9a9; }
+
+/* Dark look: MAL's own dark-mode colors, read from its stylesheet (computed styles on a dark MAL page). */
+body.dark { background: #121212; color: #e0e0e0; }
+.dark a { color: #abc4ed; }
+.dark .titlebar { background: #222; border-color: #585858; }
+.dark #user, .dark h2 { color: #e0e0e0; }
+.dark h2 { border-color: #414141; }
+.dark .tabs a { color: #a3a3a3; }
+.dark .tabs a.on { background: #f0f0f0; color: #121212; }
+.dark .row, .dark .update { border-color: #272727; }
+.dark .cover img, .dark .update img, .dark .sticker { border-color: #353535; }
+.dark select, .dark #stickerUrl { background: #121212; color: #e0e0e0; border-color: #353535; }
+.dark .grey, .dark .empty, .dark .note, .dark small { color: #bbb; }
+.dark .error { color: #e57373; }
+.dark .btn { background: #4065ba; border-color: #4065ba; }
+.dark ::-webkit-scrollbar-track { background: #121212; border-left-color: #272727; }
+.dark ::-webkit-scrollbar-thumb { background: #414141; }
+.dark ::-webkit-scrollbar-thumb:hover { background: #585858; }

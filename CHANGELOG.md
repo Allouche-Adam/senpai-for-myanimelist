@@ -1,0 +1,16 @@
+# Changelog
+
+## 0.12.0 (2026-12-05), first public version
+- Panel header: Feedback (Tally form, gets the version), Donate (Buy Me a Coffee) and GitHub links. Icons are GitHub Octicons (MIT).
+- Fixed: the panel had `<img>` tags with no `src` (mascot previews), which count as broken images. They're now empty slots that get a picture only when there is one.
+- Recommendations, news and characters pages: cards with big covers, 1/2/3 per line, read more, batches, search (multi-word, partial, ranked, `-exclude`, saved per title), character summaries with spoiler buttons.
+- Hover previews on title links (cover, colored score, status, genres, synopsis).
+- Page size, light/dark look forced client-side, ads hidden on anime/manga pages.
+- Panel: pins, recently viewed, last updates, stats, settings, mascots and custom stickers; profile mascot that flees or follows.
+
+### Bugs found and fixed along the way
+- Hover preview showed the wrong cover (it took the nearest picture, which could be the page's own sidebar cover). Now only a picture that links to the same title.
+- Light/dark through MAL's settings form failed (400, origin check) and was slow; replaced by forcing MAL's own `dark-mode` class.
+- Character bios stopped at the first spoiler; news excerpts picked up the title.
+- Number buttons invisible in light mode; pin hint text overflowed.
+- CSP errors in the panel from MAL's inline `onclick` handlers in fetched pages; they're stripped before parsing.

@@ -1,0 +1,91 @@
+{
+  "manifest_version": 3,
+  "name": "MAL Better Recs",
+  "version": "0.12.0",
+  "description": "Bigger pictures, grid layouts and keyword search on MyAnimeList, plus pins, recently viewed and your list stats in one click.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://myanimelist.net/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://myanimelist.net/*"
+      ],
+      "js": [
+        "common.js",
+        "early.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://myanimelist.net/anime/*",
+        "https://myanimelist.net/manga/*"
+      ],
+      "js": [
+        "title.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_end"
+    },
+    {
+      "matches": [
+        "https://myanimelist.net/anime/*/userrecs*",
+        "https://myanimelist.net/manga/*/userrecs*",
+        "https://myanimelist.net/anime/*/news*",
+        "https://myanimelist.net/manga/*/news*",
+        "https://myanimelist.net/anime/*/characters*",
+        "https://myanimelist.net/manga/*/characters*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_end"
+    },
+    {
+      "matches": [
+        "https://myanimelist.net/profile/*"
+      ],
+      "js": [
+        "pet.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://myanimelist.net/*"
+      ],
+      "js": [
+        "hover.js"
+      ],
+      "css": [
+        "hover.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "mascots/*"
+      ],
+      "matches": [
+        "https://myanimelist.net/*"
+      ]
+    }
+  ],
+  "optional_host_permissions": [
+    "https://*/*"
+  ]
+}

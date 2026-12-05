@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <!-- Icons: GitHub Octicons (MIT), https://primer.style/octicons -->
+  <header class="nav">MAL Better Recs
+    <span class="links">
+      <!-- TODO: replace TALLY_FORM_ID with the real form id before publishing -->
+      <a id="feedbackLink" href="https://tally.so/r/TALLY_FORM_ID"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 2.75C1 1.784 1.784 1 2.75 1h10.5c.966 0 1.75.784 1.75 1.75v7.5A1.75 1.75 0 0 1 13.25 12H9.06l-2.573 2.573A1.458 1.458 0 0 1 4 13.543V12H2.75A1.75 1.75 0 0 1 1 10.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h4.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"/></svg>Feedback</a>
+      <a href="https://buymeacoffee.com/thock"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m8 14.25.345.666a.75.75 0 0 1-.69 0l-.008-.004-.018-.01a7.152 7.152 0 0 1-.31-.17 22.055 22.055 0 0 1-3.434-2.414C2.045 10.731 0 8.35 0 5.5 0 2.836 2.086 1 4.25 1 5.797 1 7.153 1.802 8 3.02 8.847 1.802 10.203 1 11.75 1 13.914 1 16 2.836 16 5.5c0 2.85-2.045 5.231-3.885 6.818a22.066 22.066 0 0 1-3.744 2.584l-.018.01-.006.003h-.002ZM4.25 2.5c-1.336 0-2.75 1.164-2.75 3 0 2.15 1.58 4.144 3.365 5.682A20.58 20.58 0 0 0 8 13.393a20.58 20.58 0 0 0 3.135-2.211C12.92 9.644 14.5 7.65 14.5 5.5c0-1.836-1.414-3-2.75-3-1.373 0-2.609.986-3.029 2.456a.749.749 0 0 1-1.442 0C6.859 3.486 5.623 2.5 4.25 2.5Z"/></svg>Donate</a>
+      <a href="https://github.com/Allouche-Adam/mal-recs" title="Source code on GitHub" aria-label="Source code on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656"/></svg></a>
+    </span>
+  </header>
+  <div class="titlebar">
+    <span id="user"><span id="panelMascot"></span><span id="userName">My Panel</span></span>
+    <nav class="tabs"><a href="#" data-tab="home" class="on">Overview</a><a href="#" data-tab="settings">Settings</a></nav>
+  </div>
+
+  <main id="home">
+    <section>
+      <h2>Pinned</h2>
+      <div class="covers" id="pins"></div>
+    </section>
+    <section>
+      <h2>Recently Viewed</h2>
+      <div class="covers" id="recent"></div>
+    </section>
+    <section>
+      <h2><a class="more" id="historyLink" href="#">History</a>Last Updates</h2>
+      <div id="updates"></div>
+    </section>
+    <section>
+      <h2><a class="more" id="statsLink" href="#">All Stats</a>Statistics</h2>
+      <div id="stats"></div>
+    </section>
+  </main>
+
+  <main id="settings" hidden>
+    <section>
+      <h2>Display</h2>
+      <label class="row"><span>MAL look <small>(this browser only, your MAL settings stay as they are)</small></span>
+        <select id="siteTheme"><option value="mal">Automatic (your MAL setting)</option><option value="light">Light</option><option value="dark">Dark</option></select>
+      </label>
+      <label class="row">Extension appearance
+        <select id="popupTheme"><option value="mal">Automatic (same as MAL look)</option><option value="light">Light</option><option value="dark">Dark</option></select>
+      </label>
+      <label class="row">Page size
+        <select id="zoom">
+          <option value="100">100% (MAL default)</option><option value="110">110%</option>
+          <option value="120">120%</option><option value="130">130%</option><option value="140">140%</option>
+        </select>
+      </label>
+      <label class="row"><span>Hide ads <small>(on anime and manga pages)</small></span><input type="checkbox" id="hideAds"></label>
+    </section>
+    <section>
+      <h2>Mascots</h2>
+      <div class="mascot-row">
+        <span class="pic" id="mascotPreview"></span>
+        <label class="row grow">Next to Pin and on your panel
+          <select id="mascot"></select>
+        </label>
+      </div>
+      <div class="mascot-row">
+        <span class="pic" id="petPreview"></span>
+        <label class="row grow">Walking around profile pages
+          <select id="pet"></select>
+        </label>
+      </div>
+      <label class="row">Show the profile mascot<input type="checkbox" id="petOn"></label>
+      <label class="row">Profile mascot behavior
+        <select id="petMode"><option value="flee">Runs away from the cursor</option><option value="follow">Follows the cursor</option></select>
+      </label>
+      <div class="stickers" id="stickers"></div>
+      <div class="row">
+        <span>Your own sticker <small>(GIF, PNG or WebP, up to 2 MB)</small></span>
+        <label class="btn">Upload…<input type="file" id="upload" accept="image/gif,image/png,image/webp" hidden></label>
+      </div>
+      <div class="row">
+        <input id="stickerUrl" type="url" placeholder="Or paste a direct image link (…/sticker.gif)">
+        <button class="btn" id="addUrl" type="button">Add</button>
+      </div>
+      <p class="error" id="stickerMsg" hidden></p>
+    </section>
+    <section>
+      <h2>Recommendations</h2>
+      <label class="row">Extra reviews per "show more"
+        <select id="batch"><option>1</option><option>2</option><option>3</option><option>5</option><option>10</option></select>
+      </label>
+      <label class="row">"Read more" after
+        <select id="clamp">
+          <option value="200">200 characters</option><option value="350">350 characters</option>
+          <option value="600">600 characters</option><option value="100000">Never</option>
+        </select>
+      </label>
+    </section>
+    <section>
+      <h2>Improved Pages</h2>
+      <label class="row">Recommendations<input type="checkbox" id="recs"></label>
+      <label class="row">News<input type="checkbox" id="news"></label>
+      <label class="row">Characters<input type="checkbox" id="chars"></label>
+      <label class="row"><span>Hover previews <small>(rest on any anime/manga link)</small></span><input type="checkbox" id="hover"></label>
+    </section>
+    <p class="note">Changes apply right away. Page switches take effect on the next page load.</p>
+  </main>
+
+  <script src="common.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

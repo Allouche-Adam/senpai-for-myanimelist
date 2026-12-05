@@ -1,0 +1,34 @@
+/* Hover preview. Same box as MAL's "Get started" tooltip (colors, 5.5px corners, shadow), read from its
+   computed styles, in light and dark. Lives outside MAL's zoomed column, so sizes here are set a bit larger. */
+.mbr-hover-on div.hoverinfo { display: none !important; } /* MAL's own list-page hover box: ours replaces it */
+.mbr-hover { position: fixed; z-index: 10000; display: flex; gap: 12px; width: 440px; max-width: calc(100vw - 16px); padding: 12px;
+  background: #e1e7f5; color: #000; border: 1px solid #bebebe; border-radius: 5.5px; box-shadow: 0 4px 4px rgba(0,0,0,.3);
+  font: 12px/1.45 Verdana, Arial, sans-serif; text-align: left; }
+.mbr-hover[hidden] { display: none; }
+html.dark-mode .mbr-hover { background: #353535; color: #e0e0e0; border-color: #414141; }
+.mbr-hover a { color: #1c439b; }
+html.dark-mode .mbr-hover a { color: #abc4ed; }
+.mbr-hover-pic { width: 110px; aspect-ratio: 225 / 320; object-fit: cover; flex: none; align-self: flex-start; border: 1px solid rgba(127,127,127,.35); }
+.mbr-hover-body { min-width: 0; flex: 1; }
+.mbr-hover-title { display: block; font-weight: bold; font-size: 13px; margin-bottom: 6px; }
+.mbr-hover-line { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+/* Score badge: green great (8.5+), blue good (7.5+), amber mixed (6.5+), red below. */
+.mbr-score { padding: 2px 7px; font-weight: bold; font-size: 13px; color: #fff; background: #787878; }
+.mbr-score.great { background: #2db039; }
+.mbr-score.good { background: #4065ba; }
+.mbr-score.mixed { background: #f9d457; color: #000; }
+.mbr-score.poor { background: #a12f31; }
+.mbr-users { font-size: 11px; opacity: .75; }
+/* Status: green while airing/publishing, blue when finished, grey when not out yet (MAL's list colors). */
+.mbr-status { margin-left: auto; padding: 1px 6px; font-size: 11px; border: 1px solid currentColor; }
+.mbr-status.live { color: #2db039; }
+.mbr-status.done { color: #4065ba; }
+html.dark-mode .mbr-status.done { color: #abc4ed; }
+.mbr-status.soon { color: #a3a3a3; }
+.mbr-hover-facts { display: grid; grid-template-columns: auto 1fr auto 1fr; gap: 2px 8px; margin: 0 0 8px; }
+.mbr-hover-facts dt { opacity: .7; }
+.mbr-hover-facts dd { margin: 0; font-weight: bold; }
+.mbr-tags { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 8px; }
+.mbr-tags span { padding: 1px 6px; font-size: 11px; background: rgba(64,101,186,.15); border: 1px solid rgba(64,101,186,.35); }
+html.dark-mode .mbr-tags span { background: rgba(171,196,237,.12); border-color: rgba(171,196,237,.3); }
+.mbr-hover-syn { margin: 0; }

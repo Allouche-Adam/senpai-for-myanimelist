@@ -1,0 +1,61 @@
+/* Square corners, thin grey rules and MAL's blue, so the page still looks like stock MAL. */
+.mbr-bar { display: flex; gap: 6px; align-items: center; margin: 6px 0 10px; flex-wrap: wrap; font-size: 12px; }
+.mbr-search { flex: 1; min-width: 220px; padding: 4px 6px; border: 1px solid #a9a9a9; background: transparent; color: inherit; font: inherit; }
+.mbr-bar button { padding: 2px 8px; border: 1px solid #a9a9a9; background: transparent; color: inherit; cursor: pointer; font: inherit; }
+.mbr-bar button.on { background: #4065ba; border-color: #4065ba; color: #fff; }
+.mbr-tips { flex-basis: 100%; font-size: 11px; opacity: .85; }
+.mbr-tips summary { cursor: pointer; }
+.mbr-tips ul { margin: 4px 0 0 18px; padding: 0; }
+
+.mbr-grid { display: grid; grid-template-columns: repeat(var(--cols, 1), minmax(0, 1fr)); gap: 0 10px; align-items: start; }
+.mbr-card { display: flex; gap: 10px; padding: 8px 0; border-bottom: 1px solid rgba(127,127,127,.25); }
+.mbr-pic img { width: 150px; aspect-ratio: 225 / 320; object-fit: cover; display: block; border: 1px solid rgba(127,127,127,.3); }
+.mbr-grid[data-cols="2"] .mbr-pic img { width: 120px; }
+/* 3 per line: picture on top, capped so it doesn't become poster-sized. */
+.mbr-grid[data-cols="3"] .mbr-card { flex-direction: column; align-items: center; }
+.mbr-grid[data-cols="3"] .mbr-pic img { width: auto; height: 240px; }
+.mbr-grid[data-cols="3"] .mbr-body { align-self: stretch; }
+.mbr-body { min-width: 0; flex: 1; font-size: 13px; }
+.mbr-title { font-size: 14px; font-weight: bold; display: block; margin-bottom: 4px; }
+.mbr-meta { font-size: 11px; color: #787878; margin-bottom: 4px; }
+.mbr-meta:empty, .mbr-match:empty { display: none; }
+.mbr-meta p { margin: 0; }
+.mbr-match { font-size: 11px; color: #787878; margin-bottom: 4px; }
+.mbr-msg { margin: 4px 0; padding: 6px 8px; background: rgba(127,127,127,.1); line-height: 1.45; }
+.mbr-msg .mbr-text { white-space: pre-line; }
+.mbr-user { margin-top: 2px; font-size: 11px; color: #787878; }
+.mbr-body summary { cursor: pointer; font-size: 12px; margin-top: 4px; }
+.mbr-grid mark { background: #ffd54a; color: #000; padding: 0 1px; }
+/* Like MAL's own "Show spoiler" button. Transparent background, grey border and inherited text color
+   make it read right in both MAL's light and dark modes. */
+.mbr-spoiler { display: block; margin: 4px 0; padding: 5px 14px; border: 1px solid rgba(127,127,127,.45); border-radius: 3px; background: transparent; color: inherit; opacity: .85; font: inherit; font-size: 12px; cursor: pointer; }
+.mbr-spoiler:hover { background: rgba(127,127,127,.15); opacity: 1; }
+.mbr-clamp { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden; }
+/* --mbr-link is MAL's own link color for the current mode, copied in by content.js. */
+.mbr-more { padding: 0; border: 0; background: none; color: var(--mbr-link, #1d439b); font: inherit; font-size: 12px; cursor: pointer; }
+.mbr-more:hover { text-decoration: underline; }
+/* Pin button in the title bar, next to MAL's "Edit": MAL blue so it's noticed, outlined once pinned. */
+.h1.edit-info .header-right { position: relative; }
+.mbr-pin { margin-right: 14px; padding: 2px 8px; border: 1px solid #2e51a2; background: #2e51a2; color: #fff; font: bold 12px Verdana, Arial, sans-serif; cursor: pointer; }
+.mbr-pin:hover { background: #4065ba; }
+.mbr-pin.on { background: transparent; color: #2e51a2; }
+/* Copies MAL's "Get started" tooltip (its <mal-tooltip> element): colors, 5.5px corners, shadow and arrow,
+   read from its computed styles in light and dark mode. Here the arrow points up at the Pin button. */
+.mbr-pin-hint { position: absolute; right: 0; top: calc(100% + 14px); z-index: 10; width: 240px; padding: 11px;
+  background: #e1e7f5; color: #000; border: 1px solid #bebebe; border-radius: 5.5px; box-shadow: 0 4px 4px rgba(0,0,0,.3);
+  font: 11px Verdana, Arial, sans-serif; text-align: left; font-weight: normal;
+  white-space: normal; /* MAL's title bar sets nowrap, which the hint would inherit and spill out of its box */ }
+.mbr-pin-hint::before, .mbr-pin-hint::after { content: ''; position: absolute; right: var(--arrow, 24px); border: solid transparent; }
+.mbr-pin-hint::before { bottom: 100%; margin-right: -2px; border-width: 0 14px 14px; border-bottom-color: #bebebe; }
+.mbr-pin-hint::after { bottom: calc(100% - 1px); border-width: 0 12px 12px; border-bottom-color: #e1e7f5; }
+.mbr-hint-head { margin: 0 22px 6px 0; font-weight: bold; }
+.mbr-hint-close { position: absolute; top: 9px; right: 10px; font-size: 13px; cursor: pointer; }
+html.dark-mode .mbr-pin-hint { background: #353535; color: #e0e0e0; border-color: #414141; }
+html.dark-mode .mbr-pin-hint::before { border-bottom-color: #414141; }
+html.dark-mode .mbr-pin-hint::after { border-bottom-color: #353535; }
+/* Mascot sits in the title bar; negative margins keep it from making the bar taller. */
+.mbr-mascot { height: 40px; width: auto; margin: -12px 4px -12px 0; vertical-align: middle; }
+/* Profile pet: fixed to the window so it stays with you while scrolling. */
+.mbr-pet { position: fixed; z-index: 9999; width: 72px; height: 72px; object-fit: contain; cursor: pointer;
+  transform: scaleX(var(--flip, 1)); transition-property: left, top; transition-timing-function: ease-out; }
+.mbr-pet-toggle { font-size: 12px; margin-left: 14px; }
