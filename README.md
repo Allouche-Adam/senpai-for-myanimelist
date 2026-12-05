@@ -48,7 +48,7 @@ Everything stays in your browser. The extension only talks to myanimelist.net, u
 
 ## Feedback
 
-Use **Feedback** in the panel, or open an issue here.
+Use **Feedback** in the panel, [the form](https://tally.so/r/o9MWKN) (no account needed), or open an issue here.
 
 ## Support
 
