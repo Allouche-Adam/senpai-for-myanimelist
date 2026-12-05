@@ -1,5 +1,11 @@
 # Decisions
 
+## Name: Senpai for MyAnimeList (2026-12-05)
+- Chosen: "Senpai for MyAnimeList"; repo `senpai-for-myanimelist`.
+- Why: catchy, anime-flavored, and "MyAnimeList" in the name for store search.
+- Rejected: MAL Better Recs (too narrow, the extension does much more), anything with Enhanced/Redesign/Plus (taken by existing extensions), Neko for MyAnimeList.
+- Affects: manifest name, popup header, README, console tags, GitHub link; the Tally forms still say the old name.
+
 ## Mascot GIFs ship in the repo and the extension (2026-12-05)
 - Chosen: `mascots/` (Rem, L, Bless) is committed and packaged; default stays `rem`.
 - Why: owner's call; the default mascot works for anyone who installs it.

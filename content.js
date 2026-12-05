@@ -1,5 +1,5 @@
 (() => {
-  const TAG = '[MAL Better Recs]';
+  const TAG = '[Senpai]';
   const page = location.pathname.match(/^\/(anime|manga)\/\d+\/[^/]*\/(userrecs|news|characters)/)?.[2];
   if (!page) return;
   chrome.storage.sync.get(MBR_DEFAULTS, S => {

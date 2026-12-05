@@ -17,7 +17,7 @@
 
     // The title bar's right side (where MAL's "Edit" link sits) has the same class on anime and manga pages.
     const slot = document.querySelector('.h1.edit-info .header-right');
-    if (!slot) return console.warn('[MAL Better Recs] title bar not found: Pin button skipped');
+    if (!slot) return console.warn('[Senpai] title bar not found: Pin button skipped');
     // A small solid blue button rather than a plain link, so it stands out next to MAL's "Edit".
     const btn = document.createElement('button');
     btn.type = 'button';

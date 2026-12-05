@@ -68,7 +68,7 @@
   };
   const h1 = document.querySelector('h1.h1');
   if (h1) h1.insertBefore(toggle, h1.querySelector(':scope > span'));
-  else console.warn('[MAL Better Recs] profile title bar not found: pet toggle skipped');
+  else console.warn('[Senpai] profile title bar not found: pet toggle skipped');
   chrome.storage.onChanged.addListener((c, area) => area === 'sync' && c.petOn && show(c.petOn.newValue));
 
   show(petOn);

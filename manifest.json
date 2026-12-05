@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "MAL Better Recs",
+  "name": "Senpai for MyAnimeList",
   "version": "0.12.0",
   "description": "Bigger pictures, grid layouts and keyword search on MyAnimeList, plus pins, recently viewed and your list stats in one click.",
   "permissions": [

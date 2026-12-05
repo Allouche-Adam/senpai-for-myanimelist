@@ -1,4 +1,4 @@
-# MAL Better Recs
+# Senpai for MyAnimeList
 
 A Chrome extension that makes [MyAnimeList](https://myanimelist.net) nicer to browse: readable recommendation, news and character pages, hover previews, a bigger page, no ads on title pages, and a small panel with your pins, history and stats.
 

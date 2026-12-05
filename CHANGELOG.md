@@ -1,6 +1,7 @@
 # Changelog
 
 ## 0.12.0 (2026-12-05), first public version
+- Renamed from "MAL Better Recs" (working name) to "Senpai for MyAnimeList".
 - Panel header: Feedback (Tally form, gets the version), Donate (Buy Me a Coffee) and GitHub links. Icons are GitHub Octicons (MIT).
 - Removing the extension opens a short "why did you leave?" survey (Tally, optional questions, gets the version).
 - Extension icon: a white cat over "MAL" on MAL blue (made with Gemini), in 16/32/48/128 px.
