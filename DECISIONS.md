@@ -1,10 +1,10 @@
 # Decisions
 
-## Mascot GIFs stay out of the repository (2026-12-05)
-- Chosen: `mascots/` is gitignored; the README tells people to pick None or add their own sticker.
-- Why: Rem, L and Bless are other people's characters; the GIFs aren't ours to redistribute.
-- Rejected: committing them.
-- Affects: the default `mascot`/`pet` setting is `rem`, which shows nothing for someone who cloned the repo. Needs licensed or original mascots, or a `none` default, before the store release.
+## Mascot GIFs ship in the repo and the extension (2026-12-05)
+- Chosen: `mascots/` (Rem, L, Bless) is committed and packaged; default stays `rem`.
+- Why: owner's call; the default mascot works for anyone who installs it.
+- Rejected: keeping them local only (the default would show nothing for others).
+- Risk, accepted knowingly: these are other people's characters; a takedown or store rejection would mean replacing them.
 
 ## Feedback through Tally, version in the link (2026-12-05)
 - Chosen: a Tally form opened from the panel, with `?version=` added by popup.js.

@@ -40,7 +40,7 @@ Not on the Chrome Web Store yet. To try it:
 2. Open `chrome://extensions`, turn on **Developer mode**.
 3. Click **Load unpacked** and pick the unzipped folder.
 
-The built-in mascot GIFs are not part of this repository (they're other people's characters). Pick **None** or add your own sticker in the panel's Settings.
+The built-in mascots (Rem, L, Bless) are fan GIFs of characters that belong to their creators.
 
 ## Privacy
 
