@@ -2,6 +2,7 @@
 
 ## 0.12.0 (2026-12-05), first public version
 - Panel header: Feedback (Tally form, gets the version), Donate (Buy Me a Coffee) and GitHub links. Icons are GitHub Octicons (MIT).
+- Removing the extension opens a short "why did you leave?" survey (Tally, optional questions, gets the version).
 - Extension icon: a white cat over "MAL" on MAL blue (made with Gemini), in 16/32/48/128 px.
 - Mascot GIFs (Rem, L, Bless) are included in the repo.
 - Fixed: the panel had `<img>` tags with no `src` (mascot previews), which count as broken images. They're now empty slots that get a picture only when there is one.

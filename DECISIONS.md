@@ -6,6 +6,12 @@
 - Rejected: keeping them local only (the default would show nothing for others).
 - Risk, accepted knowingly: these are other people's characters; a takedown or store rejection would mean replacing them.
 
+## Uninstall survey, all questions optional (2026-12-05)
+- Chosen: `background.js` registers a separate Tally form with `chrome.runtime.setUninstallURL`.
+- Why: people leaving answer different questions than people giving feedback, and won't fill required fields.
+- Rejected: reusing the feedback form.
+- Affects: adds a background service worker; the planned welcome page will live in it too.
+
 ## Feedback through Tally, version in the link (2026-12-05)
 - Chosen: a Tally form opened from the panel, with `?version=` added by popup.js.
 - Why: no account needed for the user (GitHub issues need one), and the version tells which build a bug came from.
