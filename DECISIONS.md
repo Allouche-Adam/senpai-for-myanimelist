@@ -1,5 +1,11 @@
 # Decisions
 
+## License: PolyForm Noncommercial + paid commercial license (2026-12-05)
+- Chosen: PolyForm Noncommercial 1.0.0; selling it or using it in a product needs a paid license from the owner. Contributors agree (CONTRIBUTING.md) that their code can be licensed commercially too.
+- Why: anyone may fork, fix and share it with credit, but nobody may sell it without paying the owner.
+- Rejected: MIT (lets anyone sell it), GPL-3.0 (allows selling without paying, as long as the source is published), no license (blocks forks too).
+- Affects: no longer "open source" by the official definition, so README and store text say "source available". Copies taken while the repo was MIT stay MIT.
+
 ## Name: Senpai for MyAnimeList (2026-12-05)
 - Chosen: "Senpai for MyAnimeList"; repo `senpai-for-myanimelist`.
 - Why: catchy, anime-flavored, and "MyAnimeList" in the name for store search.

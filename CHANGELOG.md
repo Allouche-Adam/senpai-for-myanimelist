@@ -1,6 +1,7 @@
 # Changelog
 
 ## 1.0.0 (2026-12-05), first public version
+- License: PolyForm Noncommercial 1.0.0 (was MIT): free for non-commercial use, selling needs a paid license. Added CONTRIBUTING.md.
 - Renamed from "MAL Better Recs" (working name) to "Senpai for MyAnimeList".
 - Panel header: Feedback (Tally form, gets the version), Donate (Buy Me a Coffee) and GitHub links. Icons are GitHub Octicons (MIT).
 - Master switch at the bottom of Settings turns the whole extension off (plain MAL everywhere).

@@ -6,7 +6,7 @@
 
 **MyAnimeList, but nicer.** A Chrome extension for readable recommendation, news and character pages, hover previews, light or dark, a bigger page, no ads on title pages, and a small panel with your pins, history and stats.
 
-<a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2e51a2?style=flat-square" alt="MIT license"></a>&nbsp;<a href="https://buymeacoffee.com/thock"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-thock-FFC93C?style=flat-square&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-2e51a2?style=flat-square" alt="PolyForm Noncommercial license"></a>&nbsp;<a href="https://buymeacoffee.com/thock"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-thock-FFC93C?style=flat-square&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee"></a>
 
 </div>
 
@@ -74,4 +74,6 @@ If it's useful to you: [buy me a coffee](https://buymeacoffee.com/thock).
 
 ## License
 
-[MIT](LICENSE). Not affiliated with MyAnimeList.
+Free to use, fork, change and share for non-commercial purposes, with credit: [PolyForm Noncommercial 1.0.0](LICENSE).
+Want to sell it, or use it in something you sell? That needs a paid commercial license: [open an issue](https://github.com/Allouche-Adam/senpai-for-myanimelist/issues) titled "Commercial license".
+Contributions are welcome, see [CONTRIBUTING](CONTRIBUTING.md). Not affiliated with MyAnimeList.
