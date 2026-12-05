@@ -42,10 +42,11 @@
   const apply = s => {
     const z = s.zoom / 100;
     // Only zoom when the scaled 1060px column (+ margins) still fits, to avoid sideways scrolling.
-    style.textContent = SCROLL_CSS + (z !== 1 ? `@media (min-width: ${Math.ceil(1060 * z) + 120}px) { #myanimelist { zoom: ${z}; } }` : '')
+    style.textContent = !s.enabled ? '' : SCROLL_CSS
+      + (z !== 1 ? `@media (min-width: ${Math.ceil(1060 * z) + 120}px) { #myanimelist { zoom: ${z}; } }` : '')
       + (s.hideAds && onTitlePage ? AD_CSS : '');
     const was = theme;
-    theme = s.siteTheme;
+    theme = s.enabled ? s.siteTheme : 'mal'; // off: leave MAL's own light/dark choice alone
     // Going back to "Automatic" after forcing a look: MAL's own choice only comes back on reload.
     if (was !== 'mal' && theme === 'mal') return;
     enforceTheme();

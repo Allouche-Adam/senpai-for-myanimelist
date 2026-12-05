@@ -2,7 +2,7 @@
 // Data comes from the same small endpoint MAL's own list-page hover box uses (includes/ajax.inc.php).
 (async () => {
   const S = await chrome.storage.sync.get(MBR_DEFAULTS);
-  if (!S.hover) return;
+  if (!S.enabled || !S.hover) return;
   document.documentElement.classList.add('mbr-hover-on'); // hides MAL's own box on list pages (see hover.css)
 
   const DELAY = 500; // ms of resting on a link before the preview opens, so skimming past doesn't trigger it

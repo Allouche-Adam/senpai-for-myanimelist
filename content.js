@@ -4,7 +4,7 @@
   if (!page) return;
   chrome.storage.sync.get(MBR_DEFAULTS, S => {
     // Each page type can be switched off from the popup.
-    if (!S[{ userrecs: 'recs', news: 'news', characters: 'chars' }[page]]) return;
+    if (!S.enabled || !S[{ userrecs: 'recs', news: 'news', characters: 'chars' }[page]]) return;
 
     const { txt, fullImg: full, escHtml } = MBR;
 

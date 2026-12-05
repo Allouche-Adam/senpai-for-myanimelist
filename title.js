@@ -1,8 +1,8 @@
 // On anime/manga pages: remember the title for "Recently viewed" and add a Pin button next to the name.
-(() => {
+(async () => {
   const m = location.pathname.match(/^\/(anime|manga)\/(\d+)/);
   const name = document.querySelector('meta[property="og:title"]')?.content;
-  if (!m || !name) return;
+  if (!m || !name || !(await chrome.storage.sync.get(MBR_DEFAULTS)).enabled) return;
   const entry = {
     key: `${m[1]}/${m[2]}`,
     type: m[1],

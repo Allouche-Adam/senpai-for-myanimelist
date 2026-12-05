@@ -2,7 +2,8 @@
 // It uses the same pictures as the mascot (built-ins or your own stickers), picked separately in Settings,
 // and can be shown or hidden from a link in the profile's title bar.
 (async () => {
-  const { pet, petMode, petOn } = await chrome.storage.sync.get(MBR_DEFAULTS);
+  const { enabled, pet, petMode, petOn } = await chrome.storage.sync.get(MBR_DEFAULTS);
+  if (!enabled) return;
   const url = await mbrMascotUrl(pet);
   if (!url) return;
 

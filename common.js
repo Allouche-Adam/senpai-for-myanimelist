@@ -1,6 +1,7 @@
 // Settings and helpers shared by every content script and the popup. Content scripts of one extension share a scope,
 // so ??= keeps a second injection on the same page from throwing.
 globalThis.MBR_DEFAULTS ??= {
+  enabled: true,  // master switch: off = every page looks like plain MAL
   zoom: 120,      // % size of MAL's main column
   batch: 3,       // extra reviews revealed per "show more" click
   clamp: 350,     // characters before a review gets "read more"
