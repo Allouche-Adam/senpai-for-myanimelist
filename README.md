@@ -2,7 +2,7 @@
 
 A Chrome extension that makes [MyAnimeList](https://myanimelist.net) nicer to browse: readable recommendation, news and character pages, hover previews, a bigger page, no ads on title pages, and a small panel with your pins, history and stats.
 
-<!-- GIF: hero, recommendations page before/after -->
+![Recommendations as cards: big covers, 1, 2 or 3 per line](media/cards.gif)
 
 ## Features
 
@@ -12,7 +12,9 @@ A Chrome extension that makes [MyAnimeList](https://myanimelist.net) nicer to br
 - Search across every card: several words at once, partial matches, best matches first, `-word` to exclude. Matches are highlighted, and your search stays per title when you come back.
 - Character pages show each character's summary without clicking, with MAL-style spoiler buttons.
 
-<!-- GIF: searching recommendations -->
+![Searching recommendations: best matches first, words highlighted](media/search.gif)
+
+![Character summaries without clicking](media/characters.gif)
 
 **Everywhere on MAL**
 - Hover previews: rest on any anime or manga title link to see its cover, colored score, status, genres and synopsis.
@@ -20,17 +22,21 @@ A Chrome extension that makes [MyAnimeList](https://myanimelist.net) nicer to br
 - Light or dark look forced on every page, without touching your MAL account setting.
 - Ads hidden on anime and manga pages (can be turned off).
 
-<!-- GIF: hover preview -->
+![Hover preview on a title link](media/hover.gif)
+
+![Forcing the dark look from the panel](media/dark-mode.gif)
 
 **The panel (toolbar button)**
 - Pinned titles (Pin button next to a title's name), recently viewed, your last list updates and your stats, read from your MAL profile with your existing login.
 - Settings for everything above.
 
+![The panel: pins, recently viewed, updates, stats and settings](media/panel.gif)
+
 **Mascots**
 - A small sticker next to the Pin button and on the panel, and a mascot that walks around profile pages (runs away from the cursor, or follows it).
 - Bring your own: upload a GIF, PNG or WebP, or paste a direct image link.
 
-<!-- Screenshot: panel overview, light and dark -->
+![The profile mascot running from the cursor](media/mascot.gif)
 
 ## Install
 
