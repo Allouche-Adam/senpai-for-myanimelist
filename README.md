@@ -6,6 +6,8 @@
 
 **MyAnimeList, but nicer.** A Chrome extension for readable recommendation, news and character pages, hover previews, light or dark, a bigger page, no ads on title pages, and a small panel with your pins, history and stats.
 
+<a href="https://chromewebstore.google.com/detail/poncpiiopjfbpnmddmbhjglompfbjmel"><img src="https://developer.chrome.com/static/docs/webstore/branding/image/iNEddTyWiMfLSwFD6qGq.png" alt="Available in the Chrome Web Store" height="58"></a>
+
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-2e51a2?style=flat-square" alt="PolyForm Noncommercial license"></a>&nbsp;<a href="https://buymeacoffee.com/thock"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-thock-FFC93C?style=flat-square&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee"></a>
 
 </div>
@@ -48,7 +50,9 @@
 
 ## Install
 
-Not on the Chrome Web Store yet. To try it:
+Get it from the [Chrome Web Store](https://chromewebstore.google.com/detail/poncpiiopjfbpnmddmbhjglompfbjmel).
+
+Or load it from this repository:
 
 1. Download this repository (Code → Download ZIP) and unzip it.
 2. Open `chrome://extensions`, turn on **Developer mode**.
